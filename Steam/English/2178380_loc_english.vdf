@@ -83,5 +83,9 @@
 		"AchvHlwnLolly_DESC"	"Enjoyed a lollipop."
 		"AchvHlwnBar_NAME"	"The Eight Cages"
 		"AchvHlwnBar_DESC"	"Enjoyed a chocolate bar."
+		"AchvXmasGift_NAME"	"The Gift that Keeps on Giving"
+		"AchvXmasGift_DESC"	"Opened SCP-2536-1."
+		"AchvXmasMusic_NAME"	"Nothing Left to Wish for"
+		"AchvXmasMusic_DESC"	"Received a special music box as a gift."
 	}
 }
