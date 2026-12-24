@@ -83,5 +83,9 @@
 		"AchvHlwnLolly_DESC"	"Посмакував льодяником."
 		"AchvHlwnBar_NAME"	"Вісім кліток"
 		"AchvHlwnBar_DESC"	"Посмакував шоколадним батончиком."
+		"AchvXmasGift_NAME"	"Безоплатний подарунок"
+		"AchvXmasGift_DESC"	"Відкрити SCP-2536-1."
+		"AchvXmasMusic_NAME"	"Більше нічого бажати"
+		"AchvXmasMusic_DESC"	"Отримати в подарунок особливу музичну скриньку."
 	}
 }

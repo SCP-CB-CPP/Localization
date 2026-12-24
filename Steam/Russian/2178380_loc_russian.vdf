@@ -81,7 +81,11 @@
 		"AchvHlwnEye_DESC"	"Попробовать мармеладный глаз."
 		"AchvHlwnLolly_NAME"	"Скульпт-о-фонарь"
 		"AchvHlwnLolly_DESC"	"Попробовать леденец."
-		"AchvHlwnBar_NAME"	"Ловушка за ловушкой"
+		"AchvHlwnBar_NAME"	"Восемь клеток"
 		"AchvHlwnBar_DESC"	"Попробовать шоколадный батончик."
+		"AchvXmasGift_NAME"	"Безвозмездный подарок"
+		"AchvXmasGift_DESC"	"Открыть SCP-2536-1."
+		"AchvXmasMusic_NAME"	"Больше нечего желать"
+		"AchvXmasMusic_DESC"	"Получить в подарок особенную музыкальную шкатулку."
 	}
 }
