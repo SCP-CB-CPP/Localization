@@ -83,5 +83,9 @@
 		"AchvHlwnLolly_DESC"	"Hat einen Kürbis-Lolli verspeist."
 		"AchvHlwnBar_NAME"	"Rumschlendern"
 		"AchvHlwnBar_DESC"	"Hat eine Tafelschokolade verspeist."
+		"AchvXmasGift_NAME" "Geschenk mit Langzeitwirkung"
+		"AchvXmasGift_DESC" "Hat SCP-2536-1 geöffnet."
+		"AchvXmasMusic_NAME" "Nichts zu wünschen übrig"
+		"AchvXmasMusic_DESC" "Hat eine Spieluhr als Geschenk erhalten."
 	}
 }
