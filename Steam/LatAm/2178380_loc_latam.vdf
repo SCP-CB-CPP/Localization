@@ -83,5 +83,9 @@
 		"AchvHlwnLolly_DESC"	"Disfrutaste de una Paleta."
 		"AchvHlwnBar_NAME"	"Las Ocho Jaulas"
 		"AchvHlwnBar_DESC"	"Disfrutaste de una Barra de Chocolate."
+		"AchvXmasGift_NAME"	"El Regalo que Sigue Dando"
+		"AchvXmasGift_DESC"	"Abriste el SCP-2536-1."
+		"AchvXmasMusic_NAME"	"Nada Más que Desear"
+		"AchvXmasMusic_DESC"	"Recibe una caja de música especial como regalo."
 	}
 }
