@@ -38,7 +38,7 @@ Po Prostu Patryk
 Zoryn
 
 
-*Tłumacze SCP-PL Wiki:
+*SCP-PL Wiki Translators
 Cezaryx
 Dr JamesH
 Dr Mentor
@@ -52,10 +52,10 @@ PanKruk
 piofli
 PrePreEarlyAccess
 Sharha
-I inni...
+And others...
 
 
-*Proofreading and Subtitles
+*Proofreading, Subtitles, UI
 Gabriela Radziejewska ("5pider5")
 
 *Made with love from Poland :)
