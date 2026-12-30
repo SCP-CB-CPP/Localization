@@ -1,10 +1,31 @@
 ﻿
-*LOCALIZZAZIONE IN ITALIANO A CURA DI
+*Interfaccia utente italiana
+
 
 Nicholas G. ("Qualcunosksksk")
 
+
+*Sottotitoli e sottotitoli per non udenti
+
+
 Claudio L. ("fiordilatte")
 
-.italianape
 
+*Pagina di Steam
+
+
+Nicholas G. ("Qualcunosksksk")
+Claudio L. ("fiordilatte")
+
+
+*Achievements
+
+
+Claudio L. ("fiordilatte)
+
+
+*Controlli ortografici
+
+
+Riccardo Z. (".italianape")
 _za_bean_
