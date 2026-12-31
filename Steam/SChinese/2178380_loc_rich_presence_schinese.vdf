@@ -1,0 +1,26 @@
+"lang"
+{
+	"Language"	"schinese"
+	"Tokens"
+	{
+		"#StatusMenus"	"{#Status_%gamestatus%}"
+		"#StatusGame"	"{#Status_%gamestatus%}（{#Difficulty_%difficulty%}难度）"
+		"#Status_Menu"	"正在浏览主菜单"
+		"#Status_LCZ"	"正在轻收容区游荡"
+		"#Status_HCZ"	"正在重收容区游荡"
+		"#Status_EZ"	"正在办公区游荡"
+		"#Status_jorge"	"乔治一直在等你"
+		"#Status_Intro"	"正在进行 SCP-173 测试"
+		"#Status_860"	"正在穿越幽蓝森林"
+		"#Status_1499"	"正戴着 GP-5 防毒面具"
+		"#Status_PD"	"被困在口袋空间中"
+		"#Status_GateA"	"正在从 A 门逃生"
+		"#Status_GateB"	"正在从 B 门逃生"
+		"#Status_MT"	"迷失在维修通道中"
+		"#Status_Halloween"	"正在感受万圣节氛围"
+		"#Difficulty_Safe"	"Safe"
+		"#Difficulty_Euclid"	"Euclid"
+		"#Difficulty_Keter"	"Keter"
+		"#Difficulty_Esoteric"	"Esoteric"
+	}
+}
