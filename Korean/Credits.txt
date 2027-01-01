@@ -1,0 +1,4 @@
+Korean Localization -  한국어 번역
+ 
+O_Shaw (Mokoko) - overall
+doda (@owi207_doda) - GFX file requiring complex Photoshop skills (thx very much my friend!)
