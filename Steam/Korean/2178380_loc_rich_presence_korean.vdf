@@ -1,0 +1,26 @@
+"lang"
+{
+	"Language"	"korean"
+	"Tokens"
+	{
+		"#StatusMenus"	"{#Status_%gamestatus%}"
+		"#StatusGame"	"{#Difficulty_%difficulty%} 난이도에서 {#Status_%gamestatus%}"
+		"#Status_Menu"	"메뉴 살펴보기"
+		"#Status_LCZ"	"저위험 개체 격리구역을 배회하기"
+		"#Status_HCZ"	"고위험 개체 격리구역을 배회하기"
+		"#Status_EZ"	"사무 구역을 격리하기"
+		"#Status_jorge"	"호르헤가 당신을 기다리고 있어"
+		"#Status_Intro"	"SCP-173을 대상으로 하는 실험을 받기"
+		"#Status_860"	"푸른 빛 숲을 횡단하기"
+		"#Status_1499"	"GP-5 가스마스크를 쓰기"
+		"#Status_PD"	"주머니 차원에 갇히기"
+		"#Status_GateA"	"게이트 A를 통해 탈출하기"
+		"#Status_GateB"	"게이트 B를 통해 탈출하기"
+		"#Status_MT"	"유지보수 터널에서 실종되기"
+		"#Status_Halloween"	"할로윈 정신을 만끽하기"
+		"#Difficulty_Safe"	"안전"
+		"#Difficulty_Euclid"	"유클리드"
+		"#Difficulty_Keter"	"케테르"
+		"#Difficulty_Esoteric"	"난해함"
+	}
+}
