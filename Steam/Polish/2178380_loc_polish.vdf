@@ -34,7 +34,7 @@
 		"Achv500_NAME"	"Smak Nieśmiertelności"
 		"Achv500_DESC"	"Połknięto próbkę Panaceum."
 		"Achv513_NAME"	"Jeśli Zadzwonisz, On Przyjdzie"
-		"Achv513_DESC"	"Zadzwoń Starym dzwonkiem."
+		"Achv513_DESC"	"Zadzwoniono Starym dzwonkiem."
 		"Achv714_NAME"	"Wyczerpanie Psychiczne"
 		"Achv714_DESC"	"Znaleziono i założono Wymęczony pierścień."
 		"Achv789J_NAME"	"\"autorstwa naukowca jamesa, lat 11\""
@@ -74,7 +74,7 @@
 		"Achv1499_NAME"	"Krzyki Teraźniejszości"
 		"Achv1499_DESC"	"Założono Maskę przeciwgazową GP-5."
 		"AchvKeter_NAME"	"Przetrwanie w Koszmarze"
-		"AchvKeter_DESC"	"Przejdź grę na poziomie trudności Keter."
+		"AchvKeter_DESC"	"Ukończono grę na poziomie trudności Keter."
 		"Achv066_NAME"	"\"Eric?\""
 		"Achv066_DESC"	"Dokonano interakcji z Zabawką Erica."
 		"AchvHlwnEye_NAME"	"Nieograniczona Moc"
@@ -86,6 +86,6 @@
 		"AchvXmasGift_NAME"	"Strzał w Dziesiątkę"
 		"AchvXmasGift_DESC"	"Otwarto SCP-2536-1."
 		"AchvXmasMusic_NAME"	"Już Nic do Życzenia"
-		"AchvXmasMusic_DESC"	"Otrzymano specjalną pozytywkę w prezencie."
+		"AchvXmasMusic_DESC"	"Otrzymano w prezencie specjalną pozytywkę."
 	}
 }
