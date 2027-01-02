@@ -1,0 +1,26 @@
+"lang"
+{
+	"Language"	"polish"
+	"Tokens"
+	{
+		"#StatusMenus"	"{#Status_%gamestatus%}"
+		"#StatusGame"	"{#Status_%gamestatus%} na {#Difficulty_%difficulty%}"
+		"#Status_Menu"	"Przęglada menu"
+		"#Status_LCZ"	"Błąka się po Strefie Niższego Nadzoru"
+		"#Status_HCZ"	"Błąka się po Strefie Wyższego Nadzoru"
+		"#Status_EZ"	"Błąka się po Strefie Wejściowej"
+		"#Status_jorge"	"jorge się ciebie spodziewał"
+		"#Status_Intro"	"Przeprowadza eksperyment na SCP-173"
+		"#Status_860"	"Przemierza niebieskawy gaj"
+		"#Status_1499"	"Nosi maskę przeciwgazową GP-5"
+		"#Status_PD"	"Błaka się w Wymiarze Kieszonkowym"
+		"#Status_GateA"	"Ucieka przez Bramę A"
+		"#Status_GateB"	"Ucieka przez Bramę B"
+		"#Status_MT"	"Błądzi w Tunelach Konserwacyjnych"
+		"#Status_Halloween"	"Cieszy się duchem Halloween"
+		"#Difficulty_Safe"	"Bezpiecznym"
+		"#Difficulty_Euclid"	"Euclidzie"
+		"#Difficulty_Keter"	"Keterze"
+		"#Difficulty_Esoteric"	"Ezoteryku"
+	}
+}
